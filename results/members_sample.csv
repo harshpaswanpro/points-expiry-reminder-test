@@ -1,0 +1,401 @@
+member_id,arm,points,redeem_day,opted_out
+0,No reminder,3090,17,0
+1,No reminder,805,,0
+2,30 days before,854,,0
+3,7 days before,1271,38,0
+4,30 days before,529,,0
+5,30 days before,16967,,0
+6,30 days before,8450,,0
+7,30 days before,1727,,0
+8,30 days before,9571,33,0
+9,7 days before,3109,,0
+10,No reminder,1360,,0
+11,7 days before,871,,0
+12,No reminder,12861,45,0
+13,30 days before,54,,0
+14,No reminder,2224,,1
+15,30 days before,1751,,0
+16,No reminder,459,,0
+17,No reminder,1234,,0
+18,30 days before,1288,,0
+19,No reminder,2484,,0
+20,No reminder,347,,0
+21,30 days before,1770,,0
+22,No reminder,775,,0
+23,No reminder,4436,,0
+24,7 days before,778,,0
+25,30 days before,772,15,0
+26,30 days before,617,,0
+27,7 days before,542,,0
+28,30 days before,654,16,0
+29,30 days before,787,,0
+30,7 days before,1775,,0
+31,No reminder,963,,0
+32,7 days before,3512,37,0
+33,No reminder,658,,0
+34,7 days before,6172,36,0
+35,30 days before,1023,32,0
+36,30 days before,3303,30,0
+37,No reminder,362,,0
+38,7 days before,391,,0
+39,7 days before,216,,0
+40,7 days before,652,,0
+41,30 days before,4925,,0
+42,No reminder,1958,11,0
+43,No reminder,531,,0
+44,30 days before,861,,0
+45,30 days before,303,,0
+46,No reminder,2777,11,0
+47,7 days before,2519,35,0
+48,30 days before,1593,16,0
+49,7 days before,6192,,0
+50,30 days before,1668,16,0
+51,7 days before,377,,0
+52,30 days before,3364,,0
+53,7 days before,2276,18,0
+54,30 days before,2107,17,0
+55,30 days before,640,,0
+56,No reminder,3670,12,0
+57,30 days before,4864,,0
+58,30 days before,827,,0
+59,7 days before,2941,41,0
+60,7 days before,1470,,0
+61,30 days before,864,,0
+62,30 days before,2715,3,0
+63,No reminder,935,43,0
+64,7 days before,1179,,0
+65,No reminder,2008,40,0
+66,No reminder,1928,,0
+67,30 days before,1146,,0
+68,7 days before,3074,,0
+69,7 days before,2864,38,0
+70,No reminder,22307,42,0
+71,7 days before,784,,0
+72,No reminder,2653,21,0
+73,30 days before,8064,41,0
+74,7 days before,3985,,0
+75,No reminder,1605,,0
+76,7 days before,663,,0
+77,No reminder,993,,0
+78,No reminder,668,,0
+79,No reminder,2828,,0
+80,7 days before,677,36,0
+81,30 days before,1778,,0
+82,30 days before,650,,0
+83,30 days before,1147,25,0
+84,7 days before,1489,41,0
+85,30 days before,770,,0
+86,No reminder,1652,,0
+87,30 days before,1980,,0
+88,30 days before,533,,0
+89,No reminder,1449,43,0
+90,No reminder,594,,0
+91,30 days before,2234,,0
+92,7 days before,2669,22,0
+93,7 days before,1037,25,0
+94,30 days before,1847,25,0
+95,7 days before,2342,,0
+96,30 days before,4022,15,0
+97,30 days before,1012,,1
+98,No reminder,3067,,0
+99,No reminder,4184,29,0
+100,7 days before,418,,0
+101,No reminder,292,,0
+102,30 days before,360,,1
+103,30 days before,1431,,0
+104,30 days before,2512,,0
+105,7 days before,475,,0
+106,No reminder,3065,,0
+107,7 days before,1307,,0
+108,30 days before,17926,,0
+109,7 days before,1753,,0
+110,No reminder,8032,,0
+111,No reminder,365,,0
+112,No reminder,5057,,0
+113,7 days before,449,,0
+114,No reminder,946,,0
+115,No reminder,6875,34,0
+116,30 days before,957,,0
+117,7 days before,12323,,0
+118,7 days before,866,39,0
+119,No reminder,1937,45,0
+120,30 days before,2129,,0
+121,30 days before,1568,16,0
+122,No reminder,542,36,0
+123,30 days before,530,13,0
+124,No reminder,2719,,0
+125,No reminder,1342,,0
+126,30 days before,1724,,0
+127,7 days before,1566,33,0
+128,30 days before,486,,0
+129,No reminder,1220,,0
+130,No reminder,12868,,0
+131,30 days before,856,,0
+132,No reminder,802,,0
+133,No reminder,4625,,0
+134,7 days before,331,,0
+135,30 days before,1299,15,0
+136,No reminder,1300,,0
+137,No reminder,1382,,0
+138,30 days before,1742,,0
+139,No reminder,418,,0
+140,7 days before,972,38,0
+141,No reminder,3198,,0
+142,7 days before,645,,0
+143,No reminder,3502,,0
+144,7 days before,2481,,0
+145,7 days before,2174,,0
+146,30 days before,743,27,0
+147,30 days before,2355,17,0
+148,7 days before,800,,0
+149,No reminder,1283,22,0
+150,No reminder,550,,0
+151,No reminder,648,,0
+152,30 days before,1128,16,0
+153,No reminder,8191,,0
+154,No reminder,2176,,0
+155,7 days before,477,,0
+156,7 days before,6348,28,0
+157,7 days before,804,,0
+158,30 days before,1334,35,0
+159,7 days before,1444,,0
+160,7 days before,1413,,0
+161,30 days before,10867,,0
+162,7 days before,755,40,0
+163,No reminder,1674,11,0
+164,30 days before,17113,,0
+165,7 days before,2933,,0
+166,No reminder,481,,0
+167,No reminder,706,10,0
+168,30 days before,405,,0
+169,30 days before,2858,,0
+170,30 days before,909,,0
+171,30 days before,1884,,0
+172,No reminder,1168,,0
+173,No reminder,1297,,0
+174,7 days before,950,29,0
+175,7 days before,1435,,0
+176,30 days before,1405,,0
+177,7 days before,957,,0
+178,No reminder,1863,,0
+179,No reminder,2075,,0
+180,7 days before,2793,38,0
+181,7 days before,3542,,0
+182,7 days before,2743,38,0
+183,No reminder,1243,,0
+184,No reminder,985,,0
+185,7 days before,1973,,0
+186,30 days before,2370,,0
+187,30 days before,2514,16,0
+188,30 days before,5934,10,0
+189,30 days before,3310,16,0
+190,No reminder,1512,,0
+191,No reminder,1949,,0
+192,7 days before,2674,36,0
+193,30 days before,1443,,0
+194,No reminder,1287,18,0
+195,30 days before,1451,,0
+196,7 days before,4285,12,0
+197,30 days before,592,39,0
+198,7 days before,1090,,0
+199,No reminder,1999,,0
+200,30 days before,737,15,0
+201,7 days before,9635,33,0
+202,30 days before,1976,,0
+203,7 days before,1550,,0
+204,7 days before,1042,,0
+205,No reminder,951,,0
+206,30 days before,562,17,0
+207,No reminder,474,,0
+208,30 days before,1133,,0
+209,30 days before,1403,,0
+210,7 days before,454,,0
+211,30 days before,867,,0
+212,No reminder,275,,0
+213,30 days before,1592,30,0
+214,No reminder,3201,,0
+215,No reminder,2237,32,0
+216,30 days before,1386,21,0
+217,No reminder,12754,24,0
+218,No reminder,5482,,0
+219,7 days before,2378,11,0
+220,30 days before,1452,17,0
+221,30 days before,2005,15,0
+222,30 days before,1135,,0
+223,7 days before,1936,,0
+224,7 days before,2605,,0
+225,7 days before,578,,0
+226,7 days before,6133,,0
+227,7 days before,1200,,0
+228,7 days before,1123,16,0
+229,7 days before,967,,0
+230,No reminder,2777,,0
+231,No reminder,507,,0
+232,No reminder,2168,17,0
+233,30 days before,539,8,0
+234,30 days before,855,,0
+235,7 days before,670,37,0
+236,7 days before,14666,42,0
+237,7 days before,6161,,0
+238,No reminder,1161,,0
+239,7 days before,2306,24,0
+240,30 days before,10111,25,0
+241,7 days before,451,,0
+242,30 days before,3987,,0
+243,No reminder,3276,,0
+244,No reminder,629,,0
+245,No reminder,1506,,0
+246,30 days before,5018,11,0
+247,30 days before,1829,,0
+248,No reminder,473,,0
+249,30 days before,3745,,0
+250,No reminder,14540,34,0
+251,30 days before,1061,,0
+252,30 days before,2468,38,0
+253,30 days before,1024,40,0
+254,30 days before,3321,,0
+255,No reminder,1081,,0
+256,No reminder,3362,,0
+257,7 days before,627,,0
+258,7 days before,1781,,0
+259,7 days before,5467,24,0
+260,No reminder,930,,0
+261,No reminder,41837,22,0
+262,30 days before,1238,,0
+263,No reminder,4934,16,0
+264,7 days before,427,,0
+265,7 days before,2907,,0
+266,7 days before,3027,,0
+267,No reminder,1103,26,0
+268,No reminder,975,,0
+269,7 days before,121,,0
+270,30 days before,1836,43,0
+271,7 days before,1278,,0
+272,7 days before,1612,27,0
+273,30 days before,1770,,0
+274,30 days before,1230,,0
+275,7 days before,7377,,0
+276,30 days before,6472,,0
+277,7 days before,1056,39,0
+278,No reminder,1128,,0
+279,7 days before,1480,,0
+280,30 days before,3779,,0
+281,7 days before,4658,,0
+282,7 days before,2118,6,0
+283,7 days before,973,37,0
+284,7 days before,514,,0
+285,7 days before,225,,0
+286,30 days before,2531,,0
+287,No reminder,1721,,0
+288,30 days before,1128,,0
+289,No reminder,3408,15,0
+290,30 days before,881,,0
+291,7 days before,1262,,0
+292,30 days before,1215,25,1
+293,30 days before,3181,21,0
+294,No reminder,3660,27,0
+295,7 days before,1151,,0
+296,30 days before,467,,0
+297,30 days before,503,,0
+298,No reminder,2400,28,0
+299,No reminder,1270,,0
+300,30 days before,957,15,0
+301,30 days before,1876,,0
+302,7 days before,1181,,0
+303,30 days before,3829,6,0
+304,No reminder,1332,45,0
+305,No reminder,324,,0
+306,No reminder,995,43,0
+307,30 days before,1388,15,0
+308,No reminder,1136,28,0
+309,7 days before,615,,0
+310,No reminder,13331,40,0
+311,No reminder,701,,0
+312,No reminder,3546,,0
+313,No reminder,5348,,0
+314,30 days before,1360,,0
+315,30 days before,628,,0
+316,No reminder,1629,,0
+317,30 days before,989,,0
+318,7 days before,4070,,0
+319,No reminder,627,,0
+320,7 days before,1856,22,0
+321,30 days before,664,,0
+322,30 days before,4181,35,0
+323,No reminder,1803,42,0
+324,7 days before,2334,,0
+325,30 days before,1444,,0
+326,30 days before,758,,0
+327,30 days before,605,,0
+328,7 days before,1979,39,0
+329,No reminder,7800,,0
+330,No reminder,2637,,0
+331,7 days before,1703,,0
+332,7 days before,1097,16,0
+333,7 days before,1324,38,0
+334,No reminder,3368,43,0
+335,No reminder,909,,0
+336,30 days before,147,,0
+337,No reminder,1328,,0
+338,30 days before,3206,,0
+339,7 days before,2027,,0
+340,No reminder,2595,22,0
+341,No reminder,1278,23,0
+342,7 days before,253,,0
+343,30 days before,5310,10,0
+344,No reminder,1015,26,0
+345,7 days before,742,10,0
+346,7 days before,2415,,0
+347,No reminder,1384,,0
+348,No reminder,550,,0
+349,30 days before,252,34,0
+350,No reminder,1381,,0
+351,No reminder,910,32,0
+352,No reminder,577,45,0
+353,7 days before,4940,26,0
+354,No reminder,1538,34,0
+355,7 days before,2123,,0
+356,7 days before,2180,16,0
+357,30 days before,661,,0
+358,30 days before,1115,14,0
+359,30 days before,744,,0
+360,7 days before,436,,0
+361,7 days before,618,,0
+362,7 days before,2182,39,0
+363,30 days before,652,,0
+364,7 days before,2299,28,0
+365,No reminder,1278,30,0
+366,7 days before,673,,0
+367,30 days before,740,,0
+368,30 days before,8640,,0
+369,7 days before,500,,0
+370,30 days before,1850,41,0
+371,7 days before,2576,38,0
+372,No reminder,2744,18,0
+373,No reminder,5800,,0
+374,7 days before,588,,0
+375,No reminder,1580,,0
+376,7 days before,1726,,0
+377,7 days before,135,,0
+378,No reminder,1997,16,0
+379,7 days before,2560,,0
+380,No reminder,2063,,0
+381,30 days before,2081,40,0
+382,7 days before,1677,33,0
+383,7 days before,783,,0
+384,30 days before,2535,,0
+385,30 days before,495,,0
+386,30 days before,282,,0
+387,30 days before,747,,0
+388,7 days before,3387,,0
+389,7 days before,6983,,0
+390,No reminder,731,32,0
+391,7 days before,739,40,0
+392,7 days before,246,,0
+393,No reminder,3414,28,0
+394,7 days before,710,,0
+395,No reminder,1368,,0
+396,No reminder,16236,,0
+397,30 days before,4003,,0
+398,No reminder,5469,21,0
+399,7 days before,8150,17,0
