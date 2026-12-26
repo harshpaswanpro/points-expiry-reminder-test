@@ -1,81 +1,52 @@
-# Points Expiry Reminder Test
+# Before the sand runs out
 
-`SQL (recursive CTE, window functions) · Python · SciPy · Matplotlib`
+Loyalty points are about to expire. Is it better to remind people 30 days before, or 7?
 
-Loyalty points are about to expire. **Does a reminder make more members redeem, and is it better to send it 30 days or 7 days before?**
+**Short answer: 7 days. That message lifted redemption from 30.0% to 35.5%. The 30 day message led by 10.9 points on day 20 and still lost, with 33.3%.**
 
-![Demo](assets/demo.gif)
+**[▶ Run the test](https://harshpaswanpro.github.io/points-expiry-reminder-test/)** · **[See all my projects](https://harshpaswanpro.github.io/)**
 
-*The lead of each reminder over no reminder, day by day. The 30-day message looks unbeatable at first.*
+[![Three giant hourglasses with flags in a desert at sunset](assets/desert.jpg)](https://harshpaswanpro.github.io/points-expiry-reminder-test/)
 
-> The data is simulated so that anyone can run the project and check the answer.
+Three hourglasses stand in a desert, one for each group. The flags show who leads. Stop the test when you are sure.
+
+> The 45,000 members are **simulated**, so anyone can run the project and check the answer.
 
 ## What I found
 
-- **Send it 7 days before.** It raised redemption from 30.0% to 35.5%, a gain of **5.5 points** (interval 4.3 to 6.7). The 30-day reminder gained 3.3.
-- **Stopping early would have picked the wrong one.** On day 20 the 30-day reminder led by 10.9 points. Much of that was people redeeming sooner, not more people redeeming.
-- **There is a cost.** Members who turned off messages rose from 0.29% to 0.97%.
-- **Do not message members with under 500 points.** They cannot buy anything, showed no gain, and caused 37% of the extra opt-outs while being 14% of members.
+| Message | Used their points | Gain | Likely range |
+|---|---|---|---|
+| None | 30.0% | | |
+| 30 days before | 33.3% | +3.3 | 2.1 to 4.5 |
+| **7 days before** | **35.5%** | **+5.5** | **4.3 to 6.7** |
 
-## Results
+- **Sooner is not more.** Many early redeemers would have redeemed anyway. Their lead melts as the last day comes.
+- **It has a cost.** Members who turn messages off rise from 0.29% to 0.97%.
+- **Leave out members with fewer than 500 points.** They cannot buy anything. They are 14% of members and caused 37% of the extra opt-outs.
 
-### Why does the leader change?
+![The lead of each message, day by day](assets/1_over_time.png)
 
-![Why does the leader change?](assets/1_over_time.png)
+## How it is built
 
-The orange line falls because the no-reminder group catches up: many early redeemers would have redeemed anyway.
+| Path | What it does |
+|---|---|
+| `run.py` | Plans the size, simulates the members, reads the result on day 45, draws the charts |
+| `queries.sql` | The same results in SQL, with a recursive query for the days |
+| `test_project.py` | Checks SQL against pandas, that groups start equal, and that false alarms stay rare |
+| `web/` | The 3D desert, written with three.js |
 
-### Final result
-
-![Final result](assets/2_result.png)
-
-Both reminders work, and the 7-day one works better. Both raise opt-outs by a similar amount.
-
-### Who should get it?
-
-![Who should get it?](assets/3_by_balance.png)
-
-For the 7-day reminder. The small drop for members under 500 points (-1.2) is chance: the true effect there is zero by design, and it averages zero over 120 repeated tests. Small groups often show patterns that are not real.
-
-## How it works
-
-1. **Plan the size first.** Finding a 3-point gain with 90% power needs 5,945 members in each group. The test uses 15,000.
-2. **Assign at random.** 45,000 members go to no reminder, 30 days or 7 days.
-3. **Fix the decision day.** The result is read on day 45, when points expire, not when a line looks good.
-4. **Allow for two comparisons.** Intervals are widened because two reminders are each compared with none.
-5. **Watch a guardrail.** Opt-outs are measured alongside redemptions.
-
-## Run it
-
-Needs Python 3.11 or newer. It takes about a minute.
-
-```bash
+```
 pip install -r requirements.txt
-python run.py            # rebuilds every chart and result
-python test_project.py   # runs the checks
+python run.py && python test_project.py
+npm install && npm run build
 ```
 
-## Checks
+Finding a gain of 3 points nine times in ten needs 5,945 members in a group. The test uses 15,000. The ranges allow for two comparisons.
 
-- SQL results match pandas
-- Groups are alike before any message is sent
-- The planted effect is inside the interval
-- False alarms stay rare when reminders do nothing
-- The test is large enough
+## Be careful
 
-## Limits and assumptions
+- How members react is simulated too. A real programme needs its own test.
+- The test does not say if the extra redemptions are worth their cost to the bank.
+- It covers one expiry date. Repeated messages may wear people out.
 
-- The data is simulated, including how members react. A real programme needs its own test.
-- Redemptions cost the bank money. This test does not measure whether the extra ones are worth it.
-- It covers one expiry date. Repeated reminders may wear people out.
-
-## Files
-
-| File | What it holds |
-|---|---|
-| `run.py` | Data, analysis and charts |
-| `queries.sql` | The three SQL queries |
-| `style.py` | Chart style |
-| `test_project.py` | Automated checks |
-| `assets/` | Charts and demo |
-| `results/` | Tables and `metrics.json`, the source of every number above |
+By Harsh Paswan.
